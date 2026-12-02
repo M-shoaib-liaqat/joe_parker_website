@@ -81,8 +81,8 @@ const ElectricalServicesEssexPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Electrical Services Essex | Free Quotes | NICEIC Approved"
-        description="NICEIC-approved electrical services across Essex — domestic & commercial. Free no-obligation quotes, fully insured, fast response. Call today."
+        title="Electrical Services Essex | NICEIC Approved | Parker"
+        description="Domestic and commercial electrical services across Essex: rewires, consumer units, EICRs and EV chargers. NICEIC approved. Call for a free quote."
         keywords="electrical services essex, electrician essex, commercial electrical services essex, domestic electrician essex"
         canonical="/electrical-services-essex"
         structuredData={structuredData}
@@ -167,6 +167,83 @@ const ElectricalServicesEssexPage: React.FC = () => {
                   <RouterLink to="/areas" className="text-sm font-semibold text-white bg-brand-orange hover:bg-orange-600 px-4 py-2 rounded-full transition-colors">See All Areas</RouterLink>
                 </div>
               </div>
+
+              <h2 className="text-3xl font-bold text-brand-deep">What Essex Housing Means for Your Electrics</h2>
+              <p>
+                The age and type of a property decides most of what its electrics need. In the county's older towns such as Colchester and Chelmsford, Victorian and Edwardian terraces often have wiring that has been altered many times, with lighting circuits, fuse boards and extensions from different decades. Our{' '}
+                <RouterLink to="/electrician-colchester" className="text-brand-electric hover:underline font-semibold">Colchester electricians</RouterLink> and{' '}
+                <RouterLink to="/electrician-chelmsford" className="text-brand-electric hover:underline font-semibold">Chelmsford electricians</RouterLink> regularly test installations like these before recommending anything.
+              </p>
+              <p>
+                Harlow and Basildon were built as post-war new towns, so a lot of their homes are now 60 to 70 years old and still partly on original wiring. A fuse box upgrade or rewire is a frequent outcome there. See the pages for an{' '}
+                <RouterLink to="/electrician-harlow" className="text-brand-electric hover:underline font-semibold">electrician in Harlow</RouterLink> and an{' '}
+                <RouterLink to="/electrician-basildon" className="text-brand-electric hover:underline font-semibold">electrician in Basildon</RouterLink> for what we look for in those estates.
+              </p>
+              <p>
+                Along the coast, from{' '}
+                <RouterLink to="/electrician-southend" className="text-brand-electric hover:underline font-semibold">Southend</RouterLink> to{' '}
+                <RouterLink to="/electrician-tendring" className="text-brand-electric hover:underline font-semibold">Clacton and the Tendring coast</RouterLink>, salt air and damp affect outdoor fittings and older circuits, and holiday lets and guest houses need regular safety paperwork. In commuter towns like{' '}
+                <RouterLink to="/electrician-brentwood" className="text-brand-electric hover:underline font-semibold">Brentwood</RouterLink> and{' '}
+                <RouterLink to="/electrician-rayleigh" className="text-brand-electric hover:underline font-semibold">Rayleigh</RouterLink>, owners are more often extending, converting lofts and adding EV chargers. Along the Thames, the industrial sites around{' '}
+                <RouterLink to="/electrician-grays" className="text-brand-electric hover:underline font-semibold">Grays</RouterLink> and{' '}
+                <RouterLink to="/electrician-tilbury" className="text-brand-electric hover:underline font-semibold">Tilbury</RouterLink> need three-phase supplies and planned testing.
+              </p>
+
+              <h2 className="text-3xl font-bold text-brand-deep">Electrical Services We Provide Across Essex</h2>
+              <ul className="space-y-3 text-base">
+                <li><RouterLink to="/house-rewire-essex" className="text-brand-electric hover:underline font-semibold">House rewiring in Essex</RouterLink>: full and partial rewires for older homes, planned to keep disruption low, with a certificate at the end.</li>
+                <li><RouterLink to="/consumer-unit-replacement-essex" className="text-brand-electric hover:underline font-semibold">Consumer unit replacement</RouterLink>: modern RCD-protected fuse boards, tested and certified, often a first step before a kitchen or extension.</li>
+                <li><RouterLink to="/eicr-certificate-essex" className="text-brand-electric hover:underline font-semibold">EICR certificates</RouterLink>: electrical safety reports for landlords, buyers and homeowners, with clear notes on anything urgent.</li>
+                <li><RouterLink to="/ev-charging-essex" className="text-brand-electric hover:underline font-semibold">EV charger installation</RouterLink>: home and workplace charge points, with a check of your supply and cable route first.</li>
+                <li><RouterLink to="/electrical-contractors-essex" className="text-brand-electric hover:underline font-semibold">Commercial electrical contractors</RouterLink>: fit-outs, maintenance contracts, periodic testing and industrial installations for businesses.</li>
+                <li><RouterLink to="/emergency-electrician-essex" className="text-brand-electric hover:underline font-semibold">24/7 emergency electrician</RouterLink>: power loss, tripping circuits, burning smells and storm or water damage made safe.</li>
+              </ul>
+
+              <h2 className="text-3xl font-bold text-brand-deep">Areas We Cover Across Essex</h2>
+              <p>
+                We are based in Harlow, in the west of the county, and travel across Essex and into East London. Our coverage includes:
+              </p>
+              <ul className="space-y-2 text-base">
+                <li><strong>West and mid Essex:</strong>{' '}
+                  <RouterLink to="/electrician-harlow" className="text-brand-electric hover:underline">Harlow</RouterLink>,{' '}
+                  <RouterLink to="/electrician-chelmsford" className="text-brand-electric hover:underline">Chelmsford</RouterLink>,{' '}
+                  <RouterLink to="/electrician-brentwood" className="text-brand-electric hover:underline">Brentwood</RouterLink> and{' '}
+                  <RouterLink to="/electrician-braintree" className="text-brand-electric hover:underline">Braintree</RouterLink>.
+                </li>
+                <li><strong>South Essex:</strong>{' '}
+                  <RouterLink to="/electrician-basildon" className="text-brand-electric hover:underline">Basildon</RouterLink>,{' '}
+                  <RouterLink to="/electrician-southend" className="text-brand-electric hover:underline">Southend-on-Sea</RouterLink>,{' '}
+                  <RouterLink to="/electrician-rayleigh" className="text-brand-electric hover:underline">Rayleigh</RouterLink>,{' '}
+                  <RouterLink to="/electrician-shoeburyness" className="text-brand-electric hover:underline">Shoeburyness</RouterLink>,{' '}
+                  <RouterLink to="/electrician-grays" className="text-brand-electric hover:underline">Grays</RouterLink> and{' '}
+                  <RouterLink to="/electrician-tilbury" className="text-brand-electric hover:underline">Tilbury</RouterLink>.
+                </li>
+                <li><strong>North and east Essex:</strong>{' '}
+                  <RouterLink to="/electrician-colchester" className="text-brand-electric hover:underline">Colchester</RouterLink> and{' '}
+                  <RouterLink to="/electrician-tendring" className="text-brand-electric hover:underline">the Tendring district</RouterLink>.
+                </li>
+                <li><strong>East London:</strong>{' '}
+                  <RouterLink to="/electrician-east-london" className="text-brand-electric hover:underline">Stratford, Romford and Ilford</RouterLink>.
+                </li>
+              </ul>
+              <div className="rounded-2xl overflow-hidden border border-gray-200">
+                <iframe
+                  title="Map of the Essex area we cover"
+                  src="https://www.google.com/maps?q=Essex%2C%20UK&output=embed"
+                  width="100%"
+                  height="340"
+                  style={{ border: 0 }}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+              </div>
+
+              <h2 className="text-3xl font-bold text-brand-deep">How to Choose an Electrician in Essex</h2>
+              <p>
+                Whoever you hire, a few simple checks protect you. Ask whether the electrician is registered with a recognised scheme such as NICEIC, ask for a written quote that describes the work, and make sure you will receive the right certificate when the job is finished: an Electrical Installation Certificate for new circuits or a rewire, a Minor Works Certificate for smaller additions, or an EICR for an inspection. Be wary of anyone who cannot explain what they will test and how. You can read more about what each document means on our{' '}
+                <RouterLink to="/service/eicr-certificates" className="text-brand-electric hover:underline font-semibold">EICR guide</RouterLink>.
+              </p>
 
               <h2 className="text-3xl font-bold text-brand-deep">Why Choose Our Electrical Services in Essex?</h2>
               <ul className="space-y-4">

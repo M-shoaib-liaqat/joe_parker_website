@@ -82,8 +82,8 @@ const EVChargingEssexPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="EV Charger Installation Essex | Parker Electrical"
-        description="NICEIC approved EV charger installers in Essex. Smart, safe home and commercial charging points, supply checks and certification. Free quote."
+        title="EV Charger Installation Essex | NICEIC | Parker"
+        description="EV charger installation in Essex for homes and businesses. NICEIC approved electricians, supply checks and certification included. Call for a free quote."
         keywords="ev charger installation essex, electric vehicle charger essex, home ev charger installer essex, commercial ev charging essex"
         canonical="/ev-charging-essex"
         structuredData={structuredData}

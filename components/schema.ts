@@ -46,6 +46,8 @@ export function buildServiceSchema(opts: {
   description: string;
   path: string;
   areaServed: string | string[];
+  /** Neighbourhoods/villages inside the area served, emitted as Place nodes */
+  places?: string[];
 }) {
   return {
     '@type': 'Service',
@@ -54,8 +56,9 @@ export function buildServiceSchema(opts: {
     description: opts.description,
     url: `${SITE_URL}${opts.path}`,
     provider: { '@id': BUSINESS_ID },
-    areaServed: Array.isArray(opts.areaServed)
-      ? opts.areaServed.map((name) => ({ '@type': 'City', name }))
-      : { '@type': 'City', name: opts.areaServed },
+    areaServed: [
+      ...(Array.isArray(opts.areaServed) ? opts.areaServed : [opts.areaServed]).map((name) => ({ '@type': 'City', name })),
+      ...(opts.places ?? []).map((name) => ({ '@type': 'Place', name })),
+    ],
   };
 }

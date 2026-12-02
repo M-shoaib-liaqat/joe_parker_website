@@ -46,9 +46,9 @@ export const TOWNS: Record<string, TownData> = {
   Harlow: {
     name: 'Harlow',
     slug: '/electrician-harlow',
-    title: 'Electrician in Harlow | NICEIC Approved | Parker Electrical',
+    title: 'Electrician Harlow | NICEIC Approved, 24/7 | Parker',
     description:
-      'Local NICEIC approved electrician in Harlow, based in CM18. Rewires, EICRs, fuse boards, EV chargers and 24/7 emergency call-outs. Free quote.',
+      'Local electrician in Harlow (CM17 to CM20): rewires, consumer units and EICRs by NICEIC approved engineers, based in CM18. Call for a free quote.',
     keywords: 'electrician harlow, electrician in harlow, emergency electrician harlow, domestic electrician harlow, EICR harlow',
     strapline: 'NICEIC approved electricians based right here in Harlow, Essex',
     postcodes: 'CM17, CM18, CM19 and CM20',
@@ -83,9 +83,9 @@ export const TOWNS: Record<string, TownData> = {
   Basildon: {
     name: 'Basildon',
     slug: '/electrician-basildon',
-    title: 'Electrician in Basildon | NICEIC Approved | Parker',
+    title: 'Electrician Basildon | NICEIC Approved, 24/7 | Parker',
     description:
-      'NICEIC approved electrician in Basildon, Laindon, Pitsea and Wickford. Rewires, EICRs, fuse boards, EV chargers and emergency call-outs. Free quote.',
+      'Electrician in Basildon, Laindon, Pitsea and Wickford: rewires, fuse boards, EICRs and EV chargers. NICEIC approved, 24/7 cover. Call for a free quote.',
     keywords: 'electrician basildon, electrician in basildon, emergency electrician basildon, commercial electrician basildon, EICR basildon',
     strapline: 'Reliable NICEIC approved electrical work in Basildon, Essex',
     postcodes: 'SS11 to SS16, plus Billericay (CM11/CM12)',
@@ -120,9 +120,9 @@ export const TOWNS: Record<string, TownData> = {
   Chelmsford: {
     name: 'Chelmsford',
     slug: '/electrician-chelmsford',
-    title: 'Electrician in Chelmsford | NICEIC Approved | Parker',
+    title: 'Electrician Chelmsford | NICEIC Approved | Parker',
     description:
-      'NICEIC approved electrician in Chelmsford, Springfield, Great Baddow and Broomfield. Rewires, EICRs, EV chargers and 24/7 emergency call-outs. Free quote.',
+      'Electrician in Chelmsford, Springfield and Great Baddow: rewires, EICRs and EV chargers by NICEIC approved engineers. 24/7 cover. Call for a free quote.',
     keywords: 'electrician chelmsford, electrician in chelmsford, emergency electrician chelmsford, EICR chelmsford, house rewire chelmsford',
     strapline: 'NICEIC approved electricians for Chelmsford homes and businesses',
     postcodes: 'CM1, CM2 and CM3',
@@ -157,9 +157,9 @@ export const TOWNS: Record<string, TownData> = {
   Brentwood: {
     name: 'Brentwood',
     slug: '/electrician-brentwood',
-    title: 'Electrician in Brentwood | NICEIC Approved | Parker',
+    title: 'Electrician Brentwood | NICEIC Approved | Parker',
     description:
-      'NICEIC approved electrician in Brentwood, Shenfield and Hutton. Rewires, lighting, EICRs, EV chargers and 24/7 emergencies. Free, no-obligation quote.',
+      'Electrician in Brentwood, Shenfield and Hutton: rewires, lighting, EICRs and EV chargers by NICEIC approved engineers. 24/7 cover. Call for a free quote.',
     keywords: 'electrician brentwood, electrician in brentwood, electrician shenfield, emergency electrician brentwood, EV charger brentwood',
     strapline: 'Careful, certified electrical work in Brentwood, Shenfield and Hutton',
     postcodes: 'CM13, CM14 and CM15',
@@ -194,9 +194,9 @@ export const TOWNS: Record<string, TownData> = {
   'East London': {
     name: 'East London',
     slug: '/electrician-east-london',
-    title: 'Electrician in East London | NICEIC Approved | Parker',
+    title: 'Electrician East London | NICEIC Approved | Parker',
     description:
-      'NICEIC approved electrician covering Stratford, Romford and Ilford. Landlord EICRs, rewires, fuse boards and 24/7 emergency call-outs. Free quote.',
+      'Electrician in Stratford, Romford and Ilford: landlord EICRs, rewires and fuse boards by NICEIC approved engineers. 24/7 cover. Call for a free quote.',
     keywords: 'electrician east london, electrician stratford, electrician romford, electrician ilford, landlord EICR east london',
     strapline: 'NICEIC approved electricians bridging Essex and East London',
     postcodes: 'E, IG and RM postcodes',
@@ -231,9 +231,9 @@ export const TOWNS: Record<string, TownData> = {
   Southend: {
     name: 'Southend',
     slug: '/electrician-southend',
-    title: 'Electrician in Southend | NICEIC Approved | Parker',
+    title: 'Electrician Southend-on-Sea | NICEIC | Parker',
     description:
-      'NICEIC approved electrician in Southend-on-Sea, Westcliff and Leigh. Rewires, EICRs, fuse boards and 24/7 emergency call-outs. Free, no-obligation quote.',
+      'Electrician in Southend, Leigh-on-Sea and Westcliff: rewires, flat and landlord EICRs and emergencies by NICEIC approved engineers. Call for a free quote.',
     keywords: 'electrician southend, electrician in southend-on-sea, electrician leigh-on-sea, emergency electrician southend, EICR southend',
     strapline: 'Dependable NICEIC approved electrical work across Southend-on-Sea',
     postcodes: 'SS0, SS1, SS2 and SS9',
@@ -257,21 +257,21 @@ export const TOWNS: Record<string, TownData> = {
     council: "Southend-on-Sea City Council",
     planningNote: "Seafront and conversion properties in Southend often have shared supplies and old meter positions, so we start with a careful look at what is there before quoting. If you are a landlord or run a guest house, we can combine a safety inspection with any urgent repairs to keep disruption to guests or tenants low. For notifiable work, we handle the Building Regulations notification and give you the certificate.",
     faqs: [
-      { q: 'Which parts of Southend do you cover?', a: "The whole SS postcode area around Southend, including Westcliff-on-Sea, Leigh-on-Sea, Prittlewell, Chalkwell, Thorpe Bay and the seafront." },
-      { q: 'Do older seaside properties need rewiring?', a: "Often, yes. Many near-coast properties have ageing wiring, so we regularly carry out full and partial rewires alongside standard EICR safety checks." },
-      { q: 'Do you work with Southend landlords and guest house owners?', a: "Yes. We carry out landlord EICR certificates and general electrical compliance work for let properties and guest houses." },
-      { q: 'Is there an emergency electrician in Southend at weekends?', a: "Yes, our emergency service is available 24/7, including weekends and bank holidays." },
-      { q: 'Can you fit an EV charger in Southend?', a: "Yes. We install home chargers and check your supply and consumer unit first. Properties with no off-street parking are better assessed individually, so call us to discuss." },
-      { q: 'How do I get a quote in Southend?', a: "Call or WhatsApp us, or use the quick form on this page. The quote is free and there is no obligation." },
+      { q: "Which parts of Southend-on-Sea do you cover?", a: "All of it. That includes Leigh-on-Sea, Westcliff-on-Sea, Thorpe Bay, Prittlewell, Southchurch, Chalkwell and the town centre and seafront, across the SS0, SS1, SS2, SS3 and SS9 postcodes." },
+      { q: "My Southend house was built over a century ago. Will it need a full rewire?", a: "Not necessarily. Many Victorian and Edwardian houses have had partial rewires over the years. We test the installation first and tell you what is safe, what is worn out and what can wait. A full rewire is only recommended where the results justify it." },
+      { q: "I own a flat in a converted house in Westcliff. Who is responsible for the electrics?", a: "Usually you are responsible for the installation inside your flat, including your consumer unit, while the freeholder or managing agent looks after shared areas such as hallways and communal lighting. We can inspect your flat and advise on what falls where, and work with your managing agent if the problem is in a shared supply." },
+      { q: "Do you work with Southend guest houses, hotels and seafront businesses?", a: "Yes. We carry out periodic electrical testing, emergency lighting checks, fault finding and repairs for hospitality and seafront businesses. We can plan work around guest changeovers and busy seasons." },
+      { q: "Does the sea air damage electrics in Southend?", a: "It can. Salt and damp corrode outdoor sockets, garden lighting, junction boxes and older consumer units near the seafront. We use suitably rated fittings outside and look for corrosion and moisture during inspections, particularly on seafront and ground-floor properties." },
+      { q: "Can you fit an EV charger if my Southend home has no driveway?", a: "Sometimes. It depends on where the car can be parked and whether a safe cable route is possible. We look at your property, your supply and your parking arrangements before we quote, and we will tell you honestly if a charger is not practical at your address." },
     ],
   },
 
   Grays: {
     name: 'Grays',
     slug: '/electrician-grays',
-    title: 'Electrician in Grays | NICEIC Approved | Parker',
+    title: 'Electrician Grays | NICEIC Approved | Parker',
     description:
-      'NICEIC approved electrician in Grays, Thurrock and Chafford Hundred. Rewires, EICRs, industrial and domestic work, 24/7 emergencies. Free quote.',
+      'Electrician in Grays, Thurrock and Chafford Hundred: rewires, EICRs and industrial work by NICEIC approved engineers. 24/7 cover. Call for a quote.',
     keywords: 'electrician grays, electrician in grays essex, electrician thurrock, emergency electrician grays, electrician chafford hundred',
     strapline: 'NICEIC approved electrical work for Grays and Thurrock',
     postcodes: 'RM16, RM17 and RM20',
@@ -307,9 +307,9 @@ export const TOWNS: Record<string, TownData> = {
   Shoeburyness: {
     name: 'Shoeburyness',
     slug: '/electrician-shoeburyness',
-    title: 'Electrician in Shoeburyness | NICEIC Approved | Parker',
+    title: 'Electrician Shoeburyness | NICEIC Approved | Parker',
     description:
-      'NICEIC approved electrician in Shoeburyness and SS3. Rewires, EICRs, conversions and 24/7 emergency call-outs. Free quote from Parker Electrical.',
+      'Electrician in Shoeburyness and SS3: rewires, conversions and EICRs by NICEIC approved engineers, with 24/7 emergency cover. Call for a free quote today.',
     keywords: 'electrician shoeburyness, electrician in shoeburyness, emergency electrician shoeburyness, electrical contractors shoeburyness, electrician SS3',
     strapline: 'NICEIC approved electrical contractors in Shoeburyness, Essex',
     postcodes: 'SS3',
@@ -345,9 +345,9 @@ export const TOWNS: Record<string, TownData> = {
   Rayleigh: {
     name: 'Rayleigh',
     slug: '/electrician-rayleigh',
-    title: 'Electrician in Rayleigh | NICEIC Approved | Parker',
+    title: 'Electrician Rayleigh | NICEIC Approved | Parker',
     description:
-      'NICEIC approved electrician in Rayleigh, SS6. Loft conversions, extensions, rewires, EV chargers and 24/7 emergency call-outs. Free, no-obligation quote.',
+      'Electrician in Rayleigh, SS6: loft conversions, extensions, rewires and EV chargers by NICEIC approved engineers. 24/7 cover. Call for a free quote.',
     keywords: 'electrician rayleigh, electrician in rayleigh essex, loft conversion electrician rayleigh, emergency electrician rayleigh, EV charger rayleigh',
     strapline: 'NICEIC approved electricians for Rayleigh homes and extensions',
     postcodes: 'SS6',
@@ -383,9 +383,9 @@ export const TOWNS: Record<string, TownData> = {
   Braintree: {
     name: 'Braintree',
     slug: '/electrician-braintree',
-    title: 'Electrician in Braintree | NICEIC Approved | Parker',
+    title: 'Electrician Braintree | NICEIC Approved | Parker',
     description:
-      'NICEIC approved electrician in Braintree, Witham and Halstead. Rewires, commercial fit-outs, EICRs and 24/7 emergency call-outs. Free, no-obligation quote.',
+      'Electrician in Braintree, Witham and Halstead: rewires, commercial fit-outs and EICRs by NICEIC approved engineers. 24/7 cover. Call for a free quote.',
     keywords: 'electrician braintree, electrician in braintree essex, electrician witham, electrician halstead, commercial electrician braintree',
     strapline: 'NICEIC approved electricians for Braintree town and villages',
     postcodes: 'CM7 and CM77',
@@ -421,9 +421,9 @@ export const TOWNS: Record<string, TownData> = {
   Tendring: {
     name: 'Tendring',
     slug: '/electrician-tendring',
-    title: 'Electrician in Tendring | NICEIC Approved | Parker',
+    title: 'Electrician Tendring | NICEIC Approved | Parker',
     description:
-      'NICEIC approved electrician across Tendring: Clacton, Frinton, Walton and Harwich. Holiday lets, EICRs, rewires and 24/7 emergency call-outs. Free quote.',
+      'Electrician in Clacton, Frinton, Walton and Harwich: holiday-let EICRs, rewires and fuse boards by NICEIC approved engineers. Call for a free quote today.',
     keywords: 'electrician tendring, electrician clacton, electrician frinton, electrician harwich, holiday let EICR tendring',
     strapline: 'NICEIC approved electricians covering the Essex coast of Tendring',
     postcodes: 'CO11, CO12, CO13, CO15 and CO16',
@@ -459,9 +459,9 @@ export const TOWNS: Record<string, TownData> = {
   Colchester: {
     name: 'Colchester',
     slug: '/electrician-colchester',
-    title: 'Electrician in Colchester | NICEIC Approved | Parker',
+    title: 'Electrician Colchester | NICEIC Approved | Parker',
     description:
-      'NICEIC approved electrician in Colchester, Wivenhoe and Stanway. Listed-building rewires, HMO and landlord EICRs, EV chargers. Free, no-obligation quote.',
+      'Electrician in Colchester, Wivenhoe and Stanway: listed-building rewires, HMO and landlord EICRs and EV chargers by NICEIC engineers. Call for a quote.',
     keywords: 'electrician colchester, electrician in colchester, landlord EICR colchester, HMO electrician colchester, emergency electrician colchester',
     strapline: 'NICEIC approved electricians for Colchester homes, landlords and businesses',
     postcodes: 'CO1 to CO4',
@@ -496,9 +496,9 @@ export const TOWNS: Record<string, TownData> = {
   Tilbury: {
     name: 'Tilbury',
     slug: '/electrician-tilbury',
-    title: 'Electrician in Tilbury | NICEIC Approved | Parker',
+    title: 'Electrician Tilbury | NICEIC Approved | Parker',
     description:
-      'NICEIC approved electrician in Tilbury, RM18. Three-phase and industrial work plus domestic rewires, EICRs and 24/7 emergency call-outs. Free quote.',
+      'Electrician in Tilbury, RM18: three-phase and industrial work plus domestic rewires and EICRs by NICEIC approved engineers. 24/7 cover. Call for a quote.',
     keywords: 'electrician tilbury, electrician in tilbury essex, industrial electrician tilbury, emergency electrician tilbury, three phase electrician thurrock',
     strapline: 'NICEIC approved industrial and domestic electricians in Tilbury',
     postcodes: 'RM18',

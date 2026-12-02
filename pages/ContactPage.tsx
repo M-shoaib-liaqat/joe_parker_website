@@ -85,8 +85,8 @@ const ContactPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Contact Parker Electrical | Free Electrician Quote Essex"
-        description="Request a free quote from NICEIC approved electricians in Essex and London. Call, WhatsApp or send a message. 24/7 emergency call-outs available."
+        title="Free Electrician Quote Essex | Contact Parker"
+        description="Get a free quote from NICEIC approved electricians in Essex and East London for rewires, EICRs, EV chargers and emergencies. Call or WhatsApp us today."
         keywords="contact Parker Electrical Solutions, electrician quote Essex, free electrical quote Harlow, emergency electrician contact, NICEIC electrician Essex contact, electrical services quote London"
         canonical="/contact"
         structuredData={{

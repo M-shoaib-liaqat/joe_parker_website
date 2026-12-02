@@ -5,7 +5,6 @@ import { HelmetProvider } from './lib/helmet';
 import { Menu, X, Phone, Mail, Clock, ShieldCheck, Star, ChevronRight, MessageCircle, Image as ImageIcon } from 'lucide-react';
 import StickyCallBar from './components/StickyCallBar';
 import WhatsAppWidget from './components/WhatsAppWidget';
-import { trackEvent } from './lib/analytics';
 import HomePage from './pages/HomePage';
 import ServiceDetail from './pages/ServiceDetail';
 import AboutPage from './pages/AboutPage';
@@ -103,7 +102,6 @@ const Header = () => {
           ))}
           <a
             href={`tel:${BUSINESS_INFO.phone}`}
-            onClick={() => trackEvent('click_call', { source: 'header_desktop' })}
             className="bg-brand-orange text-white px-6 py-2 rounded-full font-bold flex items-center gap-2 hover:bg-orange-600 transition-all shadow-lg hover:shadow-orange-200"
           >
             <Phone size={18} />
@@ -143,7 +141,6 @@ const Header = () => {
           ))}
           <a
             href={`tel:${BUSINESS_INFO.phone}`}
-            onClick={() => trackEvent('click_call', { source: 'header_mobile_menu' })}
             className="bg-brand-deep text-white p-4 rounded-lg font-bold flex items-center justify-center gap-3 mt-4"
           >
             <Phone /> {BUSINESS_INFO.phone}
@@ -225,7 +222,7 @@ const Footer = () => {
               <Phone className="text-brand-electric shrink-0 mt-1" size={20} />
               <div>
                 <p className="font-bold">Call Us</p>
-                <a href={`tel:${BUSINESS_INFO.phone}`} onClick={() => trackEvent('click_call', { source: 'footer' })} className="text-gray-400 hover:text-white">{BUSINESS_INFO.phone}</a>
+                <a href={`tel:${BUSINESS_INFO.phone}`} className="text-gray-400 hover:text-white">{BUSINESS_INFO.phone}</a>
               </div>
             </li>
             <li className="flex items-start gap-3">

@@ -4,7 +4,6 @@ import { Phone, MessageCircle, CheckCircle2, Clock, AlertTriangle, ShieldAlert, 
 import { BUSINESS_INFO } from '../constants';
 import SEO from '../components/SEO';
 import { buildBreadcrumbSchema, buildFaqSchema, buildServiceSchema } from '../components/schema';
-import { trackEvent } from '../lib/analytics';
 import { TOWNS, TOWN_ORDER } from '../data/towns';
 
 const waLink = `https://wa.me/${BUSINESS_INFO.phone.replace(/\D/g, '')}?text=${encodeURIComponent('Hi, I have an electrical emergency...')}`;
@@ -81,7 +80,7 @@ const EmergencyElectricianEssexPage: React.FC = () => {
     <>
       <SEO
         title="Emergency Electrician Essex | 24/7 Call-Out | Parker"
-        description="Power cut or electrical emergency in Essex? NICEIC-approved engineers on call 24/7, typically on-site within 60 minutes. Call now for immediate help."
+        description="Emergency electrician in Essex, 24/7: power cuts, tripping circuits and burning smells made safe by NICEIC approved engineers. Call now for fast help."
         keywords="emergency electrician essex, 24 hour electrician essex, electrical fault finding essex, out of hours electrician essex"
         canonical="/emergency-electrician-essex"
         structuredData={structuredData}
@@ -106,7 +105,6 @@ const EmergencyElectricianEssexPage: React.FC = () => {
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <a
                     href={`tel:${BUSINESS_INFO.phone}`}
-                    onClick={() => trackEvent('click_call', { source: 'emergency_hero' })}
                     className="inline-block bg-red-600 hover:bg-red-700 text-white px-10 py-5 rounded-xl font-bold text-2xl shadow-lg transition-transform hover:scale-105"
                   >
                     Call {BUSINESS_INFO.phone}
@@ -115,7 +113,6 @@ const EmergencyElectricianEssexPage: React.FC = () => {
                     href={waLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    onClick={() => trackEvent('click_whatsapp', { source: 'emergency_hero' })}
                     className="bg-[#25D366] hover:bg-[#1ebe57] text-white px-8 py-5 rounded-xl font-bold text-xl flex items-center justify-center gap-2"
                   >
                     <MessageCircle size={22} /> WhatsApp
@@ -224,7 +221,6 @@ const EmergencyElectricianEssexPage: React.FC = () => {
                 <div className="flex justify-center">
                   <a
                     href={`tel:${BUSINESS_INFO.phone}`}
-                    onClick={() => trackEvent('click_call', { source: 'emergency_bottom' })}
                     className="bg-red-600 hover:bg-red-700 text-white px-12 py-5 rounded-xl font-bold flex items-center justify-center gap-3 transition-all shadow-lg text-xl"
                   >
                     <Phone size={24} /> Call {BUSINESS_INFO.phone}

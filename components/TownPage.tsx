@@ -6,9 +6,9 @@ import SEO from './SEO';
 import NearbyAreas from './NearbyAreas';
 import TrustSection from './TrustSection';
 import QuickQuoteForm from './QuickQuoteForm';
-import { trackEvent } from '../lib/analytics';
 import { buildBreadcrumbSchema, buildFaqSchema, buildServiceSchema } from './schema';
-import { TOWNS, SERVICE_LINKS } from '../data/towns';
+import { TOWNS, SERVICE_LINKS, TOWN_ADJACENCY } from '../data/towns';
+import { DEEP_DIVE } from '../data/townDeepDive';
 
 const waLink = `https://wa.me/${BUSINESS_INFO.phone.replace(/\D/g, '')}?text=${encodeURIComponent('Hi, I found you on your website and need help with...')}`;
 
@@ -31,6 +31,8 @@ const STEPS = [
 const TownPage: React.FC<TownPageProps> = ({ town }) => {
   const t = TOWNS[town];
   if (!t) return null;
+  const dd = DEEP_DIVE[town];
+  const neighbours = TOWN_ADJACENCY[town] ?? [];
 
   const structuredData = {
     '@context': 'https://schema.org',
@@ -40,6 +42,7 @@ const TownPage: React.FC<TownPageProps> = ({ town }) => {
         description: `Domestic and commercial electrical work in ${t.name}: rewiring, EICR testing, consumer unit upgrades, EV chargers and 24/7 emergency call-outs.`,
         path: t.slug,
         areaServed: t.name,
+        places: dd?.schemaPlaces,
       }),
       buildBreadcrumbSchema([
         { name: 'Areas We Serve', path: '/areas' },
@@ -71,7 +74,6 @@ const TownPage: React.FC<TownPageProps> = ({ town }) => {
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
                 <a
                   href={`tel:${BUSINESS_INFO.phone}`}
-                  onClick={() => trackEvent('click_call', { source: 'town_hero', town: t.name })}
                   className="bg-brand-orange hover:bg-orange-600 text-white px-8 py-3 rounded-xl font-bold flex items-center justify-center gap-2 text-lg"
                 >
                   <Phone size={20} /> Call Now
@@ -80,7 +82,6 @@ const TownPage: React.FC<TownPageProps> = ({ town }) => {
                   href={waLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={() => trackEvent('click_whatsapp', { source: 'town_hero', town: t.name })}
                   className="bg-[#25D366] hover:bg-[#1ebe57] text-white px-8 py-3 rounded-xl font-bold flex items-center justify-center gap-2 text-lg"
                 >
                   <MessageCircle size={20} /> WhatsApp
@@ -117,6 +118,35 @@ const TownPage: React.FC<TownPageProps> = ({ town }) => {
               {t.insights.map((p, i) => (
                 <p key={i} className="mb-6">{p}</p>
               ))}
+
+              {dd && (
+                <>
+                  <h2 className="text-3xl font-bold text-brand-deep mt-10 mb-4">Common Electrical Jobs in {t.name}</h2>
+                  <p className="mb-6">{dd.commonJobsIntro}</p>
+                  <div className="space-y-5 mb-10">
+                    {dd.commonJobs.map((job) => {
+                      const svc = job.service ? SERVICE_LINKS[job.service] : null;
+                      return (
+                        <div key={job.title}>
+                          <h3 className="text-xl font-bold text-brand-deep mb-1">{job.title}</h3>
+                          <p className="text-base">
+                            {job.text}
+                            {svc && (
+                              <>
+                                {' '}
+                                <RouterLink to={svc.path} className="text-brand-electric hover:underline font-semibold">
+                                  More on {svc.label} in Essex
+                                </RouterLink>
+                                .
+                              </>
+                            )}
+                          </p>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </>
+              )}
 
               <h2 className="text-3xl font-bold text-brand-deep mt-10 mb-6">Electrical Services We Provide in {t.name}</h2>
               <div className="grid sm:grid-cols-2 gap-4 mb-6">
@@ -155,13 +185,63 @@ const TownPage: React.FC<TownPageProps> = ({ town }) => {
                 ))}
               </div>
 
-              <h2 className="text-3xl font-bold text-brand-deep mt-10 mb-4">Areas We Cover Around {t.name}</h2>
-              <p className="mb-4">We cover all of {t.name} ({t.postcodes}), including:</p>
-              <ul className="grid sm:grid-cols-2 gap-2 list-disc pl-6 mb-10">
-                {t.localAreas.map((a) => (
-                  <li key={a}>{a}</li>
-                ))}
-              </ul>
+              {dd ? (
+                <>
+                  <h2 className="text-3xl font-bold text-brand-deep mt-10 mb-4">Areas We Cover in {t.name}</h2>
+                  <p className="mb-4">{dd.areasIntro}</p>
+                  <p className="mb-6 text-base">
+                    <strong>Postcode districts:</strong> {dd.postcodeDistricts.join(', ')}
+                  </p>
+                  <ul className="space-y-3 mb-8">
+                    {dd.neighbourhoods.map((n) => (
+                      <li key={n.name} className="text-base">
+                        <strong className="text-brand-deep">{n.name}.</strong> {n.note}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="rounded-2xl overflow-hidden border border-gray-200 mb-10">
+                    <iframe
+                      title={`Map of the ${t.name} area we cover`}
+                      src={`https://www.google.com/maps?q=${encodeURIComponent(dd.mapQuery)}&output=embed`}
+                      width="100%"
+                      height="340"
+                      style={{ border: 0 }}
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                      allowFullScreen
+                    />
+                  </div>
+                </>
+              ) : (
+                <>
+                  <h2 className="text-3xl font-bold text-brand-deep mt-10 mb-4">Areas We Cover Around {t.name}</h2>
+                  <p className="mb-4">We cover all of {t.name} ({t.postcodes}), including:</p>
+                  <ul className="grid sm:grid-cols-2 gap-2 list-disc pl-6 mb-10">
+                    {t.localAreas.map((a) => (
+                      <li key={a}>{a}</li>
+                    ))}
+                  </ul>
+                </>
+              )}
+
+              {neighbours.length > 0 && (
+                <p className="mb-10 text-base">
+                  Working near {t.name}? We also cover{' '}
+                  {neighbours.map((n, i) => (
+                    <React.Fragment key={n}>
+                      {i > 0 && (i === neighbours.length - 1 ? ' and ' : ', ')}
+                      <RouterLink to={TOWNS[n].slug} className="text-brand-electric hover:underline font-semibold">
+                        electrician services in {n}
+                      </RouterLink>
+                    </React.Fragment>
+                  ))}
+                  , and our{' '}
+                  <RouterLink to="/electrical-services-essex" className="text-brand-electric hover:underline font-semibold">
+                    electrical services across Essex
+                  </RouterLink>{' '}
+                  are available to anyone in between.
+                </p>
+              )}
 
               <div className="bg-brand-light p-6 md:p-8 rounded-3xl border border-gray-100 mb-10">
                 <h2 className="text-3xl font-bold text-brand-deep mb-6">Electrician in {t.name}: Your Questions Answered</h2>
@@ -184,7 +264,6 @@ const TownPage: React.FC<TownPageProps> = ({ town }) => {
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a
                     href={`tel:${BUSINESS_INFO.phone}`}
-                    onClick={() => trackEvent('click_call', { source: 'town_bottom', town: t.name })}
                     className="bg-brand-orange hover:bg-orange-600 text-white px-8 py-4 rounded-xl font-bold flex items-center justify-center gap-2 text-lg"
                   >
                     <Phone size={20} /> Call Now

@@ -391,6 +391,12 @@ const SEOContentBlock = () => (
           3. <strong>Expert Execution:</strong> Our NICEIC electricians complete the work with minimal disruption, ensuring your property remains clean and safe.<br/>
           4. <strong>Certification:</strong> Upon completion, you receive all necessary legal certification (such as EICR or Part P compliance certificates) for your records.
         </p>
+        <p className="mb-6">
+          We work across the whole of Essex and into East London. If you are looking for an{' '}
+          <Link to="/electrician-harlow" className="text-brand-electric font-semibold hover:underline">electrician in Harlow</Link>, where we are based, or an{' '}
+          <Link to="/electrician-basildon" className="text-brand-electric font-semibold hover:underline">electrician in Basildon</Link>, our local teams know the housing and the industrial estates. On the coast we cover{' '}
+          <Link to="/electrician-southend" className="text-brand-electric font-semibold hover:underline">Southend-on-Sea, Leigh-on-Sea and Westcliff</Link>, where older seaside properties often need rewires and landlord safety checks.
+        </p>
         <p>
           See our full range of <Link to="/electrical-services-essex" className="text-brand-electric font-semibold hover:underline">electrical services across Essex</Link>, or if you're a business owner, visit our dedicated page for <Link to="/electrical-contractors-essex" className="text-brand-electric font-semibold hover:underline">commercial electrical contractors in Essex</Link>.
         </p>
@@ -456,8 +462,8 @@ const HomePage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Parker Electrical Solutions | Electricians in Essex"
-        description="Family-run NICEIC approved electricians serving Essex and London since 2014. Domestic and commercial work, 24/7 emergency call-outs, free quotes."
+        title="Electricians in Essex | NICEIC Approved | Parker"
+        description="NICEIC approved electricians in Essex and East London: rewires, EICR certificates and 24/7 emergency call-outs. Family-run. Call for a free quote."
         keywords="electrician Essex, NICEIC electrician Essex, emergency electrician Essex, electrician Harlow, domestic electrician Harlow, commercial electrician London, EICR certificate Essex, consumer unit replacement Essex, house rewire Essex, landlord electrical certificate Essex, fault finding electrician Essex, electrician Chelmsford, electrician Basildon, electrician Brentwood, electrician East London"
         canonical="/"
         structuredData={homeStructuredData}

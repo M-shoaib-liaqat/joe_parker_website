@@ -82,8 +82,8 @@ const EICRCertificateEssexPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="EICR Certificate Essex | Free Quote | NICEIC Approved"
-        description="Need an EICR certificate in Essex? NICEIC-approved electricians, fast turnaround, free no-obligation quotes for landlords and homeowners. Book today."
+        title="EICR Certificate Essex | Free Quote | Parker"
+        description="EICR certificates for landlords and homeowners across Essex. NICEIC approved electrical safety reports with clear advice. Call for a free quote today."
         keywords="eicr certificate essex, electrical testing essex, electrical safety certificate essex, landlord electrical certificate essex, eicr test essex"
         canonical="/eicr-certificate-essex"
         structuredData={structuredData}

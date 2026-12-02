@@ -80,8 +80,8 @@ const ElectricalContractorsEssexPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Electrical Contractors Essex | Commercial | Parker"
-        description="Commercial electrical contractors in Essex: office and retail fit-outs, industrial installations, testing and maintenance contracts. Free quotes."
+        title="Electrical Contractors Essex | NICEIC | Parker"
+        description="Commercial electrical contractors in Essex: fit-outs, testing, maintenance and industrial installs by NICEIC approved engineers. Call for a free quote."
         keywords="electrical contractors essex, commercial electrician essex, industrial electrical contractors essex, business electrician essex"
         canonical="/electrical-contractors-essex"
         structuredData={structuredData}

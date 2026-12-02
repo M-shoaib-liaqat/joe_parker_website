@@ -46,8 +46,8 @@ const GalleryPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Electrical Work Gallery | Parker Electrical Solutions"
-        description="Photos of domestic and commercial electrical installations across Essex and London by NICEIC approved electricians. See the quality of our work."
+        title="Electrical Installation Gallery Essex | Parker"
+        description="See our electrical work across Essex: rewires, lighting and commercial installations by NICEIC approved electricians. Call for a free quote on yours."
         keywords="electrical work gallery Essex, NICEIC approved projects, domestic electrical installations Harlow, commercial electrical work London, kitchen rewire gallery, lighting installation portfolio, EV charger installation photos"
         canonical="/gallery"
         structuredData={{

@@ -45,8 +45,8 @@ const AreasPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Areas We Cover | Electricians in Essex & London | Parker"
-        description="NICEIC approved electricians covering Harlow, Chelmsford, Basildon, Southend, Colchester, East London and more. Find your local Parker Electrical team."
+        title="Electricians Across Essex & East London | Parker"
+        description="NICEIC approved electricians covering Harlow, Chelmsford, Basildon, Southend, Colchester and London. Rewires, EICRs, 24/7 cover. Call for a free quote."
         keywords="electrician service areas Essex, emergency electrician London, NICEIC electrician Harlow, electrical services Chelmsford, commercial electrician Basildon, domestic electrician Brentwood, electrician East London"
         canonical="/areas"
         structuredData={areasStructuredData}

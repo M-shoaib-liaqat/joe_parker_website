@@ -62,8 +62,8 @@ const HouseRewireEssexPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="House Rewire Essex | Full & Partial Rewiring | Parker"
-        description="NICEIC approved house rewiring in Essex, full or partial, with minimal disruption and full certification. Free, no-obligation quotes."
+        title="House Rewire Essex | NICEIC Approved | Parker"
+        description="Full and partial house rewires across Essex by NICEIC approved electricians, with minimal disruption and full certification. Call for a free quote."
         keywords="house rewire essex, full rewire essex, partial rewire essex, rewiring cost essex, electrician essex"
         canonical="/house-rewire-essex"
         structuredData={structuredData}

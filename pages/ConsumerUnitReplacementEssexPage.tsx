@@ -62,8 +62,8 @@ const ConsumerUnitReplacementEssexPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Consumer Unit Replacement Essex | Fuse Box Upgrades | Parker"
-        description="Upgrade your old fuse box to a modern, safe consumer unit. Parker Electrical Solutions offers NICEIC approved consumer unit replacements in Essex."
+        title="Consumer Unit Replacement Essex | NICEIC | Parker"
+        description="Fuse box upgrades and consumer unit replacements across Essex by NICEIC approved electricians, fully tested and certified. Call for a free quote."
         keywords="consumer unit replacement essex, fuse box upgrade essex, new consumer unit essex, electrician essex"
         canonical="/consumer-unit-replacement-essex"
         structuredData={structuredData}

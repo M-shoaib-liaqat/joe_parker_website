@@ -18,8 +18,8 @@ const AboutPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="About Parker Electrical | NICEIC Approved Essex Electricians"
-        description="Family-run NICEIC approved electricians serving Essex and London since 2014. Meet Joe Parker and see how we work on homes and businesses."
+        title="About Parker Electrical | Family-Run NICEIC Electricians"
+        description="Family-run, NICEIC approved electricians led by Joe Parker, serving Essex and East London since 2014. Rewires, EICRs, EV chargers. Call for a quote."
         keywords="about Parker Electrical Solutions, NICEIC approved electrician Essex, Joe Parker electrician, family run electrician Harlow, electrical contractor Essex, electrical services London"
         canonical="/about"
         structuredData={aboutStructuredData}
