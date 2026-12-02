@@ -2,6 +2,7 @@ import React from 'react';
 import { Phone, CheckCircle2, FileCheck } from 'lucide-react';
 import { BUSINESS_INFO } from '../constants';
 import SEO from '../components/SEO';
+import ServiceAreaLinks from '../components/ServiceAreaLinks';
 import { Link as RouterLink } from 'react-router-dom';
 import { buildBreadcrumbSchema } from '../components/schema';
 import QuickCTABanner from '../components/QuickCTABanner';
@@ -17,18 +18,7 @@ const EICRCertificateEssexPage: React.FC = () => {
         "@type": "Service",
         "name": "EICR Certificates in Essex",
         "serviceType": "Electrical Installation Condition Report (EICR)",
-        "provider": {
-          "@type": "LocalBusiness",
-          "name": "Parker Electrical Solutions Ltd",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "125 The Briars",
-            "addressLocality": "Harlow",
-            "addressRegion": "Essex",
-            "postalCode": "CM18 7EN",
-            "addressCountry": "GB"
-          }
-        },
+        "provider": { "@id": "https://www.parkerelectricalsolutions.uk/#business" },
         "areaServed": "Essex",
         "description": "NICEIC approved EICR certificates and electrical testing for landlords, homeowners, and businesses across Essex."
       },
@@ -190,6 +180,8 @@ const EICRCertificateEssexPage: React.FC = () => {
 
               <TrustSection />
               <LocalProofStrip />
+
+              <ServiceAreaLinks service="EICR certificates" />
 
               {/* CTA */}
               <div className="bg-brand-deep text-white p-8 rounded-2xl text-center shadow-lg">

@@ -398,8 +398,8 @@ export const SERVICES: Service[] = [
     description: 'NICEIC approved landlord safety testing and reports.',
     longDescription: 'Ensuring your property meets current safety regulations with thorough EICR inspections. Ideal for landlords and homeowners alike.',
     heroImage: '/assets/domestic/domestic3.jpeg',
-    seoTitle: 'What Is an EICR? Electrical Safety Certificate Explained | Parker Electrical',
-    metaDescription: 'What is an EICR (Electrical Installation Condition Report), who needs one, how often, and what the C1/C2/C3 fault codes mean. A plain-English guide from NICEIC approved electricians.',
+    seoTitle: 'What Is an EICR? Electrical Safety Certificate Guide',
+    metaDescription: 'What an EICR is, who needs one, how often, and what the C1, C2 and C3 codes mean. A plain-English guide from NICEIC approved electricians.',
     keywords: 'what is an EICR, EICR meaning, electrical installation condition report explained, EICR fault codes, how often EICR needed',
     features: ['Fast Turnaround', 'Detailed Reports', 'Remedial Estimates', 'NICEIC Certified'],
     educationalFAQ: [
@@ -429,8 +429,8 @@ export const SERVICES: Service[] = [
     description: 'Fast response electrical repairs when you need them most.',
     longDescription: 'Available 24/7 for all electrical emergencies in Essex and London. We aim to be with you in under 60 minutes.',
     heroImage: '/assets/domestic/domestic9.jpeg',
-    seoTitle: 'What Counts as an Electrical Emergency? A Homeowner\'s Guide | Parker Electrical',
-    metaDescription: 'How to tell if you have a genuine electrical emergency, what to do while you wait for help, and when it\'s safe to just turn off the power yourself. Guidance from NICEIC approved electricians.',
+    seoTitle: 'What Counts as an Electrical Emergency? | Parker',
+    metaDescription: 'How to spot a genuine electrical emergency, what to do while you wait for help and when to switch off the power. Advice from NICEIC electricians.',
     keywords: 'electrical emergency signs, is this an electrical emergency, what to do power outage, tripped circuit breaker help, burning smell electrical socket',
     features: ['24/7 Availability', 'Under 60min Response', 'Fault Finding', 'Safe & Secure Repairs'],
     educationalFAQ: [
@@ -460,8 +460,8 @@ export const SERVICES: Service[] = [
     description: 'From extra sockets to full home automation and lighting.',
     longDescription: 'Quality workmanship for every aspect of your home\'s electrical systems.',
     heroImage: '/assets/domestic/domestic5.jpeg',
-    seoTitle: 'Domestic Electrician Essex | NICEIC Approved | Parker Electrical',
-    metaDescription: 'Professional domestic electrician in Essex & London. NICEIC approved, fully insured. Services include full/partial rewires, consumer unit replacement, kitchen & bathroom electrical installation, additional sockets, downlights, smoke & CO detectors, and EICR certificates. Free quotes available.',
+    seoTitle: 'Domestic Electrician Essex | NICEIC Approved | Parker',
+    metaDescription: 'Domestic electrician in Essex and London: rewires, consumer units, kitchens and bathrooms, sockets, lighting, smoke alarms and EICRs. Free quotes.',
     features: ['House Wiring', 'Lighting Design', 'Socket Upgrades', 'Fuse Board Changes']
   },
   {
@@ -477,8 +477,8 @@ export const SERVICES: Service[] = [
     description: 'Reactive and routine electrical work for shops, offices, and restaurants across Essex.',
     longDescription: 'NICEIC approved commercial electrician for the day-to-day electrical work Essex businesses need — not just large-scale fit-outs.',
     heroImage: '/assets/industrial/industrial2.jpeg',
-    seoTitle: 'Commercial Electrician Essex | Shops, Offices & Restaurants | Parker Electrical',
-    metaDescription: 'Need a commercial electrician in Essex for your shop, restaurant, or office? Parker Electrical Solutions provides NICEIC approved reactive and routine electrical work for small and medium Essex businesses.',
+    seoTitle: 'Commercial Electrician Essex | Shops & Offices | Parker',
+    metaDescription: 'Commercial electrician in Essex for shops, restaurants and offices. NICEIC approved reactive and routine electrical work. Free quotes.',
     keywords: 'commercial electrician essex, business electrician essex, shop electrician essex, restaurant electrician essex, office electrician essex, PAT testing essex',
     features: ['Office Fit-outs', 'Maintenance Contracts', 'Emergency Lighting', 'PAT Testing'],
     extraContent: [
@@ -513,8 +513,8 @@ export const SERVICES: Service[] = [
     description: 'Expert installation of home and commercial EV charging points.',
     longDescription: 'Upgrade your home with a fast, safe EV charging point installed by certified professionals.',
     heroImage: 'https://images.unsplash.com/photo-1600490819734-6311c5c6f517?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGV2JTIwY2hhcmdlcnxlbnwwfHwwfHx8MA%3D%3D',
-    seoTitle: 'EV Charger Installation Guide: Costs, Grants & Process | Parker Electrical',
-    metaDescription: 'Everything to know before installing a home EV charger: tethered vs untethered, typical costs, the OZEV grant, and what happens on installation day. A plain-English guide from NICEIC approved electricians.',
+    seoTitle: 'EV Charger Installation Guide | Parker Electrical',
+    metaDescription: 'What to know before installing a home EV charger: tethered or untethered, supply checks and what happens on installation day. NICEIC approved.',
     keywords: 'EV charger installation guide, tethered vs untethered EV charger, OZEV grant explained, home EV charger cost, EV charger installation process',
     features: ['Smart Chargers', 'Tethered & Socketed', 'Load Management', 'Grant Support'],
     educationalFAQ: [
@@ -544,8 +544,8 @@ export const SERVICES: Service[] = [
     description: 'Full or partial house rewires with minimal disruption.',
     longDescription: 'Future-proof your home and ensure safety with a professional full or partial rewire.',
     heroImage: 'https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/electrical-wiring/_jcr_content/root/container/container_2072089177/teaser_copy_copy_cop_688802308.coreimg.jpeg/1741675137288/electrical-wiring-6.jpeg',
-    seoTitle: 'House Rewiring Guide: Signs, Process & Costs Explained | Parker Electrical',
-    metaDescription: 'How to tell if your house needs rewiring, the difference between a full and partial rewire, how long it takes, and whether you can stay in your home during the work. A guide from NICEIC approved electricians.',
+    seoTitle: 'House Rewiring Guide: Signs & Process | Parker',
+    metaDescription: 'How to tell if your house needs rewiring, full vs partial rewires, how long it takes and whether you can stay at home during the work.',
     keywords: 'signs house needs rewiring, full vs partial rewire, how long does a house rewire take, house rewire process explained, old wiring warning signs',
     features: ['Minimal Disruption', 'Safety Certified', 'Modern Solutions', '10-Year Guarantee'],
     educationalFAQ: [

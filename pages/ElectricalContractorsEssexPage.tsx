@@ -2,6 +2,7 @@ import React from 'react';
 import { Phone, CheckCircle2, Zap } from 'lucide-react';
 import { BUSINESS_INFO } from '../constants';
 import SEO from '../components/SEO';
+import ServiceAreaLinks from '../components/ServiceAreaLinks';
 import { Link as RouterLink } from 'react-router-dom';
 import { buildBreadcrumbSchema, buildServiceSchema } from '../components/schema';
 import QuickCTABanner from '../components/QuickCTABanner';
@@ -13,22 +14,6 @@ const ElectricalContractorsEssexPage: React.FC = () => {
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Electrician",
-        "name": "Parker Electrical Solutions - Commercial Contractors",
-        "url": "https://www.parkerelectricalsolutions.uk/electrical-contractors-essex",
-        "telephone": BUSINESS_INFO.phone,
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "125 The Briars",
-          "addressLocality": "Harlow",
-          "addressRegion": "Essex",
-          "postalCode": "CM18 7EN",
-          "addressCountry": "GB"
-        },
-        "areaServed": "Essex",
-        "description": "Professional commercial electrical contractors in Essex. Industrial installations, office fit-outs, and maintenance."
-      },
       buildServiceSchema({
         name: 'Commercial Electrical Contractors Essex',
         description: 'Commercial and industrial electrical contracting across Essex — office fit-outs, three-phase installations, EICR testing, and planned maintenance.',
@@ -95,8 +80,8 @@ const ElectricalContractorsEssexPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Electrical Contractors Essex | Commercial Electricians | Parker"
-        description="Looking for expert commercial electrical contractors in Essex? We specialize in office fit-outs, industrial installations, and business maintenance contracts."
+        title="Electrical Contractors Essex | Commercial | Parker"
+        description="Commercial electrical contractors in Essex: office and retail fit-outs, industrial installations, testing and maintenance contracts. Free quotes."
         keywords="electrical contractors essex, commercial electrician essex, industrial electrical contractors essex, business electrician essex"
         canonical="/electrical-contractors-essex"
         structuredData={structuredData}
@@ -202,6 +187,8 @@ const ElectricalContractorsEssexPage: React.FC = () => {
 
               <TrustSection />
               <LocalProofStrip />
+
+              <ServiceAreaLinks service="commercial electrical work" />
 
               {/* CTA */}
               <div className="bg-brand-deep text-white p-8 rounded-2xl text-center mt-12 shadow-lg">

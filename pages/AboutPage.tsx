@@ -12,24 +12,14 @@ const AboutPage: React.FC = () => {
     "name": "About Parker Electrical Solutions | NICEIC Approved Electrician Essex",
     "description": "Learn about Parker Electrical Solutions, a family-run NICEIC approved electrical contractor serving Essex and London since 2014. Meet Joe Parker and our commitment to quality electrical services.",
     "url": "https://www.parkerelectricalsolutions.uk/about",
-    "mainEntity": {
-      "@type": "LocalBusiness",
-      "name": "Parker Electrical Solutions Ltd",
-      "founder": {
-        "@type": "Person",
-        "name": "Joe Parker",
-        "jobTitle": "Lead Electrician"
-      },
-      "foundingDate": "2014",
-      "description": "Family-run NICEIC approved electrical contractor specializing in domestic and commercial electrical services across Essex and London"
-    }
+    "mainEntity": { "@id": "https://www.parkerelectricalsolutions.uk/#business" }
   };
 
   return (
     <>
       <SEO
-        title="About Parker Electrical Solutions | NICEIC Approved Electrician Essex"
-        description="Learn about Parker Electrical Solutions, a family-run NICEIC approved electrical contractor serving Essex and London since 2014. Meet Joe Parker and our commitment to quality electrical services."
+        title="About Parker Electrical | NICEIC Approved Essex Electricians"
+        description="Family-run NICEIC approved electricians serving Essex and London since 2014. Meet Joe Parker and see how we work on homes and businesses."
         keywords="about Parker Electrical Solutions, NICEIC approved electrician Essex, Joe Parker electrician, family run electrician Harlow, electrical contractor Essex, electrical services London"
         canonical="/about"
         structuredData={aboutStructuredData}

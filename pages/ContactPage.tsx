@@ -85,8 +85,8 @@ const ContactPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Contact NICEIC Electrician Essex | Parker Electrical Solutions"
-        description="Contact Parker Electrical Solutions for NICEIC approved electrical services in Essex & London. Get a free quote for rewires, EICR certificates, consumer unit replacements, and emergency repairs. Call +447737447302 or email Pesolutions.ltd@hotmail.com."
+        title="Contact Parker Electrical | Free Electrician Quote Essex"
+        description="Request a free quote from NICEIC approved electricians in Essex and London. Call, WhatsApp or send a message. 24/7 emergency call-outs available."
         keywords="contact Parker Electrical Solutions, electrician quote Essex, free electrical quote Harlow, emergency electrician contact, NICEIC electrician Essex contact, electrical services quote London"
         canonical="/contact"
         structuredData={{
@@ -95,20 +95,7 @@ const ContactPage: React.FC = () => {
           "name": "Contact Parker Electrical Solutions",
           "description": "Get in touch with Essex's leading NICEIC approved electrician for free quotes and emergency electrical services",
           "url": "https://www.parkerelectricalsolutions.uk/contact",
-          "mainEntity": {
-            "@type": "LocalBusiness",
-            "name": "Parker Electrical Solutions Ltd",
-            "telephone": "+447737447302",
-            "email": "Pesolutions.ltd@hotmail.com",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "125 The Briars",
-              "addressLocality": "Harlow",
-              "addressRegion": "Essex",
-              "postalCode": "CM18 7EN",
-              "addressCountry": "GB"
-            }
-          }
+          "mainEntity": { "@id": "https://www.parkerelectricalsolutions.uk/#business" }
         }}
       />
       <div className="bg-brand-light min-h-screen pt-32 pb-20">

@@ -3,6 +3,7 @@ import React from 'react';
 import { Phone, CheckCircle2, Shield, ClipboardList, PhoneCall, Wrench, FileCheck } from 'lucide-react';
 import { BUSINESS_INFO } from '../constants';
 import SEO from '../components/SEO';
+import ServiceAreaLinks from '../components/ServiceAreaLinks';
 import { Link as RouterLink } from 'react-router-dom';
 import { buildBreadcrumbSchema, buildServiceSchema } from '../components/schema';
 import QuickCTABanner from '../components/QuickCTABanner';
@@ -14,22 +15,6 @@ const ElectricalServicesEssexPage: React.FC = () => {
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Electrician",
-        "name": "Parker Electrical Solutions - Essex Services",
-        "url": "https://www.parkerelectricalsolutions.uk/electrical-services-essex",
-        "telephone": BUSINESS_INFO.phone,
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "125 The Briars",
-          "addressLocality": "Harlow",
-          "addressRegion": "Essex",
-          "postalCode": "CM18 7EN",
-          "addressCountry": "GB"
-        },
-        "areaServed": "Essex",
-        "description": "Top-rated electrical services across Essex for both domestic and commercial clients."
-      },
       buildServiceSchema({
         name: 'Electrical Services Essex',
         description: 'Domestic and commercial electrical services across Essex, including rewiring, EICR testing, consumer unit upgrades, EV charging, and emergency call-outs.',
@@ -236,6 +221,8 @@ const ElectricalServicesEssexPage: React.FC = () => {
 
               <TrustSection />
               <LocalProofStrip />
+
+              <ServiceAreaLinks service="electrical services" />
 
               {/* CTA */}
               <div className="bg-brand-deep text-white p-8 rounded-2xl text-center mt-12 shadow-lg">

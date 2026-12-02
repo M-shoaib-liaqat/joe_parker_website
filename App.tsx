@@ -9,7 +9,7 @@ const { HelmetProvider } = HelmetAsync;
 import { Menu, X, Phone, Mail, Clock, ShieldCheck, Star, ChevronRight, MessageCircle, Image as ImageIcon } from 'lucide-react';
 import StickyCallBar from './components/StickyCallBar';
 import WhatsAppWidget from './components/WhatsAppWidget';
-import { initGA, trackEvent } from './lib/analytics';
+import { trackEvent } from './lib/analytics';
 import HomePage from './pages/HomePage';
 import ServiceDetail from './pages/ServiceDetail';
 import AboutPage from './pages/AboutPage';
@@ -18,25 +18,14 @@ import AreasPage from './pages/AreasPage';
 import GalleryPage from './pages/GalleryPage';
 import ElectricalServicesEssexPage from './pages/ElectricalServicesEssexPage';
 import ElectricalContractorsEssexPage from './pages/ElectricalContractorsEssexPage';
-import ElectricianHarlowPage from './pages/ElectricianHarlowPage';
-import ElectricianChelmsfordPage from './pages/ElectricianChelmsfordPage';
-import ElectricianBasildonPage from './pages/ElectricianBasildonPage';
-import ElectricianBrentwoodPage from './pages/ElectricianBrentwoodPage';
-import ElectricianEastLondonPage from './pages/ElectricianEastLondonPage';
-import ElectricianSouthendPage from './pages/ElectricianSouthendPage';
-import ElectricianGraysPage from './pages/ElectricianGraysPage';
-import ElectricianShoeburynessPage from './pages/ElectricianShoeburynessPage';
-import ElectricianRayleighPage from './pages/ElectricianRayleighPage';
-import ElectricianBraintreePage from './pages/ElectricianBraintreePage';
-import ElectricianTendringPage from './pages/ElectricianTendringPage';
-import ElectricianColchesterPage from './pages/ElectricianColchesterPage';
-import ElectricianTilburyPage from './pages/ElectricianTilburyPage';
 import EICRCertificateEssexPage from './pages/EICRCertificateEssexPage';
 import HouseRewireEssexPage from './pages/HouseRewireEssexPage';
 import ConsumerUnitReplacementEssexPage from './pages/ConsumerUnitReplacementEssexPage';
 import EVChargingEssexPage from './pages/EVChargingEssexPage';
 import EmergencyElectricianEssexPage from './pages/EmergencyElectricianEssexPage';
 import Chatbot from './components/Chatbot';
+import TownPage from './components/TownPage';
+import NotFoundPage from './pages/NotFoundPage';
 import { BUSINESS_INFO, SERVICES } from './constants';
 
 const ScrollToTop = () => {
@@ -291,24 +280,25 @@ export const AppShell: React.FC = () => {
             <Route path="/service/:slug" element={<ServiceDetail />} />
             <Route path="/electrical-services-essex" element={<ElectricalServicesEssexPage />} />
             <Route path="/electrical-contractors-essex" element={<ElectricalContractorsEssexPage />} />
-            <Route path="/electrician-harlow" element={<ElectricianHarlowPage />} />
-            <Route path="/electrician-chelmsford" element={<ElectricianChelmsfordPage />} />
-            <Route path="/electrician-basildon" element={<ElectricianBasildonPage />} />
-            <Route path="/electrician-brentwood" element={<ElectricianBrentwoodPage />} />
-            <Route path="/electrician-east-london" element={<ElectricianEastLondonPage />} />
-            <Route path="/electrician-southend" element={<ElectricianSouthendPage />} />
-            <Route path="/electrician-grays" element={<ElectricianGraysPage />} />
-            <Route path="/electrician-shoeburyness" element={<ElectricianShoeburynessPage />} />
-            <Route path="/electrician-rayleigh" element={<ElectricianRayleighPage />} />
-            <Route path="/electrician-braintree" element={<ElectricianBraintreePage />} />
-            <Route path="/electrician-tendring" element={<ElectricianTendringPage />} />
-            <Route path="/electrician-colchester" element={<ElectricianColchesterPage />} />
-            <Route path="/electrician-tilbury" element={<ElectricianTilburyPage />} />
+            <Route path="/electrician-harlow" element={<TownPage town="Harlow" />} />
+            <Route path="/electrician-chelmsford" element={<TownPage town="Chelmsford" />} />
+            <Route path="/electrician-basildon" element={<TownPage town="Basildon" />} />
+            <Route path="/electrician-brentwood" element={<TownPage town="Brentwood" />} />
+            <Route path="/electrician-east-london" element={<TownPage town="East London" />} />
+            <Route path="/electrician-southend" element={<TownPage town="Southend" />} />
+            <Route path="/electrician-grays" element={<TownPage town="Grays" />} />
+            <Route path="/electrician-shoeburyness" element={<TownPage town="Shoeburyness" />} />
+            <Route path="/electrician-rayleigh" element={<TownPage town="Rayleigh" />} />
+            <Route path="/electrician-braintree" element={<TownPage town="Braintree" />} />
+            <Route path="/electrician-tendring" element={<TownPage town="Tendring" />} />
+            <Route path="/electrician-colchester" element={<TownPage town="Colchester" />} />
+            <Route path="/electrician-tilbury" element={<TownPage town="Tilbury" />} />
             <Route path="/eicr-certificate-essex" element={<EICRCertificateEssexPage />} />
             <Route path="/house-rewire-essex" element={<HouseRewireEssexPage />} />
             <Route path="/consumer-unit-replacement-essex" element={<ConsumerUnitReplacementEssexPage />} />
             <Route path="/ev-charging-essex" element={<EVChargingEssexPage />} />
             <Route path="/emergency-electrician-essex" element={<EmergencyElectricianEssexPage />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </main>
         <Footer />
@@ -321,10 +311,6 @@ export const AppShell: React.FC = () => {
 };
 
 const App: React.FC = () => {
-  useEffect(() => {
-    initGA();
-  }, []);
-
   return (
     <HelmetProvider>
       <BrowserRouter>

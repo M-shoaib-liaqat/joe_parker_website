@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, Star, Shield, ArrowRight, Phone, Clock, MapPin, Award, Image as ImageIcon } from 'lucide-react';
 import { BUSINESS_INFO, SERVICES, REVIEWS, GALLERY_IMAGES, getIcon } from '../constants';
 import SEO from '../components/SEO';
+import { TOWNS, TOWN_ORDER } from '../data/towns';
 
 const Hero = () => (
   <section className="relative flex items-center overflow-hidden bg-brand-deep lg:min-h-[85vh] -mt-16 lg:mt-0 pt-16 lg:pt-0">
@@ -125,36 +126,84 @@ const EmergencyBanner = () => (
   </div>
 );
 
+// Each service card links to the dedicated landing page for that service
+// (descriptive anchor text), with the longer guide as a secondary link.
+const SERVICE_PAGES: Record<string, { path: string; anchor: string }> = {
+  'eicr-certificates': { path: '/eicr-certificate-essex', anchor: 'EICR certificates in Essex' },
+  'emergency-electrician': { path: '/emergency-electrician-essex', anchor: '24/7 emergency electrician in Essex' },
+  'domestic-electrician': { path: '/electrical-services-essex', anchor: 'Domestic electrical services in Essex' },
+  'commercial-electrician': { path: '/electrical-contractors-essex', anchor: 'Commercial electrical contractors in Essex' },
+  'ev-charger-installation': { path: '/ev-charging-essex', anchor: 'EV charger installation in Essex' },
+  'house-rewiring': { path: '/house-rewire-essex', anchor: 'House rewiring in Essex' },
+};
+
 const ServicesSection = () => (
   <section id="services" className="py-24 bg-brand-light scroll-mt-32">
     <div className="container mx-auto px-4">
       <div className="text-center max-w-2xl mx-auto mb-16 space-y-4">
-        <h2 className="text-4xl font-bold text-brand-deep uppercase tracking-tight">Expert Electrical Contractors in Essex</h2>
+        <h2 className="text-4xl font-bold text-brand-deep tracking-tight">Our Electrical Services</h2>
         <div className="w-20 h-1 bg-brand-orange mx-auto"></div>
         <p className="text-gray-600 text-lg">
-          Expertly delivered NICEIC approved electrical solutions for every sector.
+          NICEIC approved electricians for homes, landlords and businesses. Pick a service to see what is included.
         </p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {SERVICES.map((s) => (
-          <div key={s.id} className="bg-white p-8 rounded-3xl shadow-sm hover:shadow-2xl transition-all group border border-gray-100 hover:-translate-y-2">
-            <div className="bg-brand-light text-brand-electric w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand-electric group-hover:text-white transition-all duration-500 shadow-inner">
-              {getIcon(s.icon)}
+        {SERVICES.map((s) => {
+          const page = SERVICE_PAGES[s.slug];
+          return (
+            <div key={s.id} className="bg-white p-8 rounded-3xl shadow-sm hover:shadow-2xl transition-all group border border-gray-100 hover:-translate-y-2">
+              <div className="bg-brand-light text-brand-electric w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand-electric group-hover:text-white transition-all duration-500 shadow-inner">
+                {getIcon(s.icon)}
+              </div>
+              <h3 className="text-2xl font-bold mb-4 group-hover:text-brand-electric transition-colors">{s.title}</h3>
+              <p className="text-gray-600 mb-6 line-clamp-2">
+                {s.description}
+              </p>
+              <Link
+                to={page ? page.path : `/service/${s.slug}`}
+                className="text-brand-deep font-bold flex items-center gap-2 group-hover:gap-3 transition-all underline decoration-brand-orange/30 decoration-4 underline-offset-4"
+              >
+                {page ? page.anchor : 'Learn More'} <ArrowRight size={18} />
+              </Link>
+              {page && (
+                <Link to={`/service/${s.slug}`} className="block mt-3 text-sm text-gray-500 hover:text-brand-electric hover:underline">
+                  Read our guide: {s.title}
+                </Link>
+              )}
             </div>
-            <h3 className="text-2xl font-bold mb-4 group-hover:text-brand-electric transition-colors">{s.title}</h3>
-            <p className="text-gray-600 mb-6 line-clamp-2">
-              {s.description}
-            </p>
-            <Link
-              to={`/service/${s.slug}`}
-              className="text-brand-deep font-bold flex items-center gap-2 group-hover:gap-3 transition-all underline decoration-brand-orange/30 decoration-4 underline-offset-4"
-            >
-              Learn More <ArrowRight size={18} />
-            </Link>
-          </div>
-        ))}
+          );
+        })}
       </div>
+    </div>
+  </section>
+);
+
+const AreasSection = () => (
+  <section id="areas" className="py-20 bg-white scroll-mt-32">
+    <div className="container mx-auto px-4 max-w-5xl">
+      <div className="text-center mb-10 space-y-4">
+        <h2 className="text-4xl font-bold text-brand-deep tracking-tight">Areas We Cover</h2>
+        <div className="w-20 h-1 bg-brand-orange mx-auto"></div>
+        <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+          Based in Harlow, we work across Essex and East London. Find your local electrician below.
+        </p>
+      </div>
+      <ul className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+        {TOWN_ORDER.map((name) => (
+          <li key={name}>
+            <Link
+              to={TOWNS[name].slug}
+              className="flex items-center gap-2 bg-brand-light hover:bg-brand-electric hover:text-white text-brand-deep font-semibold px-4 py-3 rounded-xl border border-gray-100 transition-colors"
+            >
+              <MapPin size={16} className="shrink-0 text-brand-orange" /> Electrician in {name}
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <p className="text-center mt-8">
+        <Link to="/areas" className="text-brand-electric font-semibold hover:underline">See all areas we serve</Link>
+      </p>
     </div>
   </section>
 );
@@ -327,11 +376,11 @@ const SEOContentBlock = () => (
   <section className="py-24 bg-gray-50 border-t border-gray-200">
     <div className="container mx-auto px-4 max-w-5xl">
       <div className="prose prose-lg max-w-none text-gray-700">
-        <h2 className="text-3xl font-bold text-brand-deep mb-6">Comprehensive Electrical Services in Essex</h2>
+        <h2 className="text-3xl font-bold text-brand-deep mb-6">Why Homes and Businesses Choose Parker Electrical</h2>
         <p className="mb-6">
-          At Parker Electrical Solutions, we are dedicated to providing the highest standard of <strong>electrical services in Essex</strong>. As a fully insured, NICEIC-approved contractor, we bring unparalleled expertise to both domestic households and commercial enterprises. Whether you are dealing with a sudden power outage in Harlow, planning a full house rewire in Chelmsford, or upgrading your commercial distribution boards in Basildon, our team delivers safe, compliant, and cost-effective solutions.
+          At Parker Electrical Solutions, we are dedicated to providing a high standard of electrical work. As a fully insured, NICEIC-approved contractor, we bring unparalleled expertise to both domestic households and commercial enterprises. Whether you are dealing with a sudden power outage in Harlow, planning a full house rewire in Chelmsford, or upgrading your commercial distribution boards in Basildon, our team delivers safe, compliant, and cost-effective solutions.
         </p>
-        <h3 className="text-2xl font-bold text-brand-deep mb-4 mt-8">Why Are We The Top Choice for Electrical Contractors in Essex?</h3>
+        <h3 className="text-2xl font-bold text-brand-deep mb-4 mt-8">A Local, Family-Run Team</h3>
         <p className="mb-6">
           Finding an electrician you can trust is critical. Our family-run business has been operating since 2014, building a reputation for transparency, punctuality, and precision. We don't just "fix faults"—we engineer long-lasting electrical infrastructure. Every project, from a simple socket addition to a complex commercial EICR inspection, is executed with strict adherence to the 18th Edition wiring regulations.
         </p>
@@ -356,50 +405,14 @@ const HomePage: React.FC = () => {
     "@graph": [
       {
         "@type": "WebPage",
-        "name": "Parker Electrical Solutions | NICEIC Approved Electrician Essex & London",
+        "name": "Parker Electrical Solutions | Electricians in Essex",
+        "isPartOf": { "@id": "https://www.parkerelectricalsolutions.uk/#website" },
+        "about": { "@id": "https://www.parkerelectricalsolutions.uk/#business" },
         "description": "Professional NICEIC approved electrician serving Essex and London. Domestic & commercial electrical services including rewiring, EICR certificates, emergency repairs, and EV charging installations.",
         "url": "https://www.parkerelectricalsolutions.uk"
       },
-      {
-        "@type": "LocalBusiness",
-        "name": "Parker Electrical Solutions Ltd",
-        "image": "https://www.parkerelectricalsolutions.uk/assets/logo/logo.png",
-        "description": "Family-run NICEIC approved electrical contractor serving Essex and London since 2014",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "125 The Briars",
-          "addressLocality": "Harlow",
-          "addressRegion": "Essex",
-          "postalCode": "CM18 7EN",
-          "addressCountry": "GB"
-        },
-        "telephone": "+447737447302",
-        "email": "Pesolutions.ltd@hotmail.com",
-        "sameAs": [
-          "https://www.facebook.com/Parkerelectricalsolution/",
-          "https://www.checkatrade.com/trades/parkerelectricalsolutions"
-        ],
-        // Sourced from the real REVIEWS data in constants.tsx (also rendered
-        // visibly further down this page) — no invented ratings.
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": (REVIEWS.reduce((sum, r) => sum + r.stars, 0) / REVIEWS.length).toFixed(1),
-          "reviewCount": REVIEWS.length,
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": REVIEWS.map(r => ({
-          "@type": "Review",
-          "author": { "@type": "Person", "name": r.name },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": r.stars,
-            "bestRating": "5",
-            "worstRating": "1"
-          },
-          "reviewBody": r.text
-        }))
-      },
+      // The business entity (@id #business) lives once, in index.html. Review/AggregateRating markup
+      // is intentionally omitted until real Google reviews exist (TODO).
       {
         "@type": "FAQPage",
         "mainEntity": [
@@ -443,8 +456,8 @@ const HomePage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Parker Electrical Solutions | Trusted Electrical Contractors in Essex"
-        description="Family-run NICEIC approved electrical contractor serving Essex and London since 2014. Domestic & commercial work, emergency call-outs, and free no-obligation quotes."
+        title="Parker Electrical Solutions | Electricians in Essex"
+        description="Family-run NICEIC approved electricians serving Essex and London since 2014. Domestic and commercial work, 24/7 emergency call-outs, free quotes."
         keywords="electrician Essex, NICEIC electrician Essex, emergency electrician Essex, electrician Harlow, domestic electrician Harlow, commercial electrician London, EICR certificate Essex, consumer unit replacement Essex, house rewire Essex, landlord electrical certificate Essex, fault finding electrician Essex, electrician Chelmsford, electrician Basildon, electrician Brentwood, electrician East London"
         canonical="/"
         structuredData={homeStructuredData}
@@ -453,6 +466,7 @@ const HomePage: React.FC = () => {
         <Hero />
         <EmergencyBanner />
         <ServicesSection />
+        <AreasSection />
         <GalleryHighlights />
         <WhyChooseUs />
         <Testimonials />

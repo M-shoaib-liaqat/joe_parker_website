@@ -1,4 +1,18 @@
-const SITE_URL = 'https://www.parkerelectricalsolutions.uk';
+export const SITE_URL = 'https://www.parkerelectricalsolutions.uk';
+/** The single sitewide business entity (defined once in index.html). Page-level nodes reference this @id. */
+export const BUSINESS_ID = `${SITE_URL}/#business`;
+
+/** Builds a schema.org FAQPage node from plain question/answer pairs. */
+export function buildFaqSchema(faqs: { q: string; a: string }[]) {
+  return {
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  };
+}
 
 /** A single crumb in a breadcrumb trail. `path` is site-relative, e.g. "/electrician-harlow". */
 export interface BreadcrumbItem {
@@ -39,11 +53,7 @@ export function buildServiceSchema(opts: {
     name: opts.name,
     description: opts.description,
     url: `${SITE_URL}${opts.path}`,
-    provider: {
-      '@type': 'Electrician',
-      name: 'Parker Electrical Solutions Ltd',
-      telephone: '+447737447302',
-    },
+    provider: { '@id': BUSINESS_ID },
     areaServed: Array.isArray(opts.areaServed)
       ? opts.areaServed.map((name) => ({ '@type': 'City', name }))
       : { '@type': 'City', name: opts.areaServed },

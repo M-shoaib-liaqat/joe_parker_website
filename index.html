@@ -69,7 +69,7 @@
       gtag('config', 'G-SFZTPJBT5E');
     </script>
 
-    <!-- Structured Data - Unified @graph -->
+    <!-- Structured Data - Unified @graph. TODO(client): add the Google Business Profile URL to sameAs once the listing is claimed/merged; confirm the Facebook + Checkatrade URLs are correct. -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -83,7 +83,21 @@
           "image": "https://www.parkerelectricalsolutions.uk/assets/logo/logo.png",
           "telephone": "+447737447302",
           "email": "Pesolutions.ltd@hotmail.com",
-          "description": "Professional NICEIC approved electrical services for domestic and commercial clients in Essex.",
+          "description": "NICEIC approved electricians providing domestic and commercial electrical services across Essex and East London, including rewiring, EICR certificates, consumer unit upgrades, EV chargers and 24/7 emergency call-outs.",
+          "foundingDate": "2014",
+          "founder": { "@type": "Person", "name": "Joe Parker", "jobTitle": "Lead Electrician" },
+          "sameAs": [
+            "https://www.facebook.com/Parkerelectricalsolution/",
+            "https://www.checkatrade.com/trades/parkerelectricalsolutions"
+          ],
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "08:00",
+              "closes": "17:00"
+            }
+          ],
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "125 The Briars",
@@ -99,6 +113,18 @@
           },
           "areaServed": [
             { "@type": "City", "name": "Harlow" },
+            { "@type": "City", "name": "Chelmsford" },
+            { "@type": "City", "name": "Basildon" },
+            { "@type": "City", "name": "Brentwood" },
+            { "@type": "City", "name": "East London" },
+            { "@type": "City", "name": "Southend" },
+            { "@type": "City", "name": "Grays" },
+            { "@type": "City", "name": "Shoeburyness" },
+            { "@type": "City", "name": "Rayleigh" },
+            { "@type": "City", "name": "Braintree" },
+            { "@type": "City", "name": "Tendring" },
+            { "@type": "City", "name": "Colchester" },
+            { "@type": "City", "name": "Tilbury" },
             { "@type": "AdministrativeArea", "name": "Essex" }
           ],
           "priceRange": "££",

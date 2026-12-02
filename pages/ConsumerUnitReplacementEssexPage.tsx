@@ -2,6 +2,8 @@ import React from 'react';
 import { Phone, CheckCircle2, Zap, AlertTriangle } from 'lucide-react';
 import { BUSINESS_INFO } from '../constants';
 import SEO from '../components/SEO';
+import { buildBreadcrumbSchema } from '../components/schema';
+import ServiceAreaLinks from '../components/ServiceAreaLinks';
 import { Link as RouterLink } from 'react-router-dom';
 
 const ConsumerUnitReplacementEssexPage: React.FC = () => {
@@ -12,21 +14,11 @@ const ConsumerUnitReplacementEssexPage: React.FC = () => {
         "@type": "Service",
         "name": "Consumer Unit Replacements in Essex",
         "serviceType": "Fuse Box Upgrade",
-        "provider": {
-          "@type": "LocalBusiness",
-          "name": "Parker Electrical Solutions Ltd",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "125 The Briars",
-            "addressLocality": "Harlow",
-            "addressRegion": "Essex",
-            "postalCode": "CM18 7EN",
-            "addressCountry": "GB"
-          }
-        },
+        "provider": { "@id": "https://www.parkerelectricalsolutions.uk/#business" },
         "areaServed": "Essex",
         "description": "Safe, compliant consumer unit (fuse box) replacements and upgrades across Essex by NICEIC approved electricians."
       },
+      buildBreadcrumbSchema([{ name: 'Consumer Unit Replacement Essex', path: '/consumer-unit-replacement-essex' }]),
       {
         "@type": "FAQPage",
         "mainEntity": [
@@ -155,6 +147,8 @@ const ConsumerUnitReplacementEssexPage: React.FC = () => {
                   </div>
                 </div>
               </div>
+
+              <ServiceAreaLinks service="consumer unit replacement" />
 
               {/* CTA */}
               <div className="bg-brand-deep text-white p-8 rounded-2xl text-center shadow-lg">

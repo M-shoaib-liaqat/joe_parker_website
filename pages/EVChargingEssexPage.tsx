@@ -2,6 +2,7 @@ import React from 'react';
 import { Phone, CheckCircle2, BatteryCharging, Leaf } from 'lucide-react';
 import { BUSINESS_INFO } from '../constants';
 import SEO from '../components/SEO';
+import ServiceAreaLinks from '../components/ServiceAreaLinks';
 import { Link as RouterLink } from 'react-router-dom';
 import { buildBreadcrumbSchema } from '../components/schema';
 import QuickCTABanner from '../components/QuickCTABanner';
@@ -17,18 +18,7 @@ const EVChargingEssexPage: React.FC = () => {
         "@type": "Service",
         "name": "EV Charger Installation in Essex",
         "serviceType": "Electric Vehicle Charger Installer",
-        "provider": {
-          "@type": "LocalBusiness",
-          "name": "Parker Electrical Solutions Ltd",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "125 The Briars",
-            "addressLocality": "Harlow",
-            "addressRegion": "Essex",
-            "postalCode": "CM18 7EN",
-            "addressCountry": "GB"
-          }
-        },
+        "provider": { "@id": "https://www.parkerelectricalsolutions.uk/#business" },
         "areaServed": "Essex",
         "description": "Professional EV charger installations for homes and businesses across Essex. Fast, smart, and safe charging solutions."
       },
@@ -92,8 +82,8 @@ const EVChargingEssexPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="EV Charger Installation Essex | Home & Commercial | Parker"
-        description="Looking for professional EV charger installers in Essex? Parker Electrical Solutions provides smart, safe electric vehicle charging points for homes and businesses."
+        title="EV Charger Installation Essex | Parker Electrical"
+        description="NICEIC approved EV charger installers in Essex. Smart, safe home and commercial charging points, supply checks and certification. Free quote."
         keywords="ev charger installation essex, electric vehicle charger essex, home ev charger installer essex, commercial ev charging essex"
         canonical="/ev-charging-essex"
         structuredData={structuredData}
@@ -192,6 +182,8 @@ const EVChargingEssexPage: React.FC = () => {
 
               <TrustSection />
               <LocalProofStrip />
+
+              <ServiceAreaLinks service="EV charger installation" />
 
               {/* CTA */}
               <div className="bg-brand-deep text-white p-8 rounded-2xl text-center shadow-lg">

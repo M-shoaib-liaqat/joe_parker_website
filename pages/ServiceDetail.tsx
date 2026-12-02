@@ -51,18 +51,7 @@ const ServiceDetail: React.FC = () => {
               "@type": "Service",
               "name": service.title,
               "description": service.longDescription,
-              "provider": {
-                "@type": "LocalBusiness",
-                "name": "Parker Electrical Solutions Ltd",
-                "address": {
-                  "@type": "PostalAddress",
-                  "streetAddress": "125 The Briars",
-                  "addressLocality": "Harlow",
-                  "addressRegion": "Essex",
-                  "postalCode": "CM18 7EN",
-                  "addressCountry": "GB"
-                }
-              },
+              "provider": { "@id": "https://www.parkerelectricalsolutions.uk/#business" },
               "areaServed": [
                 {
                   "@type": "Place",

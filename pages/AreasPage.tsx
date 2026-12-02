@@ -39,79 +39,14 @@ const AreasPage: React.FC = () => {
     "name": "Areas We Serve | Parker Electrical Solutions | Electrician Essex & London",
     "description": "Parker Electrical Solutions serves all of Essex and Greater London with NICEIC approved electrical services. Emergency electrician available 24/7 across Harlow, Chelmsford, Basildon, Brentwood, and East London.",
     "url": "https://www.parkerelectricalsolutions.uk/areas",
-    "mainEntity": {
-      "@type": "LocalBusiness",
-      "name": "Parker Electrical Solutions Ltd",
-      "areaServed": [
-        {
-          "@type": "Place",
-          "name": "Essex"
-        },
-        {
-          "@type": "Place",
-          "name": "Greater London"
-        },
-        {
-          "@type": "Place",
-          "name": "Harlow"
-        },
-        {
-          "@type": "Place",
-          "name": "Chelmsford"
-        },
-        {
-          "@type": "Place",
-          "name": "Basildon"
-        },
-        {
-          "@type": "Place",
-          "name": "Brentwood"
-        },
-        {
-          "@type": "Place",
-          "name": "East London"
-        },
-        {
-          "@type": "Place",
-          "name": "Southend-on-Sea"
-        },
-        {
-          "@type": "Place",
-          "name": "Grays"
-        },
-        {
-          "@type": "Place",
-          "name": "Shoeburyness"
-        },
-        {
-          "@type": "Place",
-          "name": "Rayleigh"
-        },
-        {
-          "@type": "Place",
-          "name": "Braintree"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Tendring"
-        },
-        {
-          "@type": "Place",
-          "name": "Colchester"
-        },
-        {
-          "@type": "Place",
-          "name": "Tilbury"
-        }
-      ]
-    }
+    "mainEntity": { "@id": "https://www.parkerelectricalsolutions.uk/#business" }
   };
 
   return (
     <>
       <SEO
-        title="Electrician Areas Essex & London | NICEIC Approved | Parker"
-        description="NICEIC approved electrician serving Harlow, Chelmsford, Basildon, Brentwood, Colchester, Romford, East London, Southend-on-Sea, and all of Essex & Greater London. Domestic & commercial electrical services. Family-run since 2014, fully insured."
+        title="Areas We Cover | Electricians in Essex & London | Parker"
+        description="NICEIC approved electricians covering Harlow, Chelmsford, Basildon, Southend, Colchester, East London and more. Find your local Parker Electrical team."
         keywords="electrician service areas Essex, emergency electrician London, NICEIC electrician Harlow, electrical services Chelmsford, commercial electrician Basildon, domestic electrician Brentwood, electrician East London"
         canonical="/areas"
         structuredData={areasStructuredData}

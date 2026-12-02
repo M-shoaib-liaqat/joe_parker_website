@@ -2,6 +2,8 @@ import React from 'react';
 import { Phone, CheckCircle2, Home, Zap } from 'lucide-react';
 import { BUSINESS_INFO } from '../constants';
 import SEO from '../components/SEO';
+import { buildBreadcrumbSchema } from '../components/schema';
+import ServiceAreaLinks from '../components/ServiceAreaLinks';
 import { Link as RouterLink } from 'react-router-dom';
 
 const HouseRewireEssexPage: React.FC = () => {
@@ -12,21 +14,11 @@ const HouseRewireEssexPage: React.FC = () => {
         "@type": "Service",
         "name": "House Rewiring in Essex",
         "serviceType": "Electrical Rewiring",
-        "provider": {
-          "@type": "LocalBusiness",
-          "name": "Parker Electrical Solutions Ltd",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "125 The Briars",
-            "addressLocality": "Harlow",
-            "addressRegion": "Essex",
-            "postalCode": "CM18 7EN",
-            "addressCountry": "GB"
-          }
-        },
+        "provider": { "@id": "https://www.parkerelectricalsolutions.uk/#business" },
         "areaServed": "Essex",
         "description": "Professional full and partial house rewiring services across Essex by NICEIC approved electricians."
       },
+      buildBreadcrumbSchema([{ name: 'House Rewire Essex', path: '/house-rewire-essex' }]),
       {
         "@type": "FAQPage",
         "mainEntity": [
@@ -70,8 +62,8 @@ const HouseRewireEssexPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="House Rewire Essex | Full & Partial Rewiring | Parker Electrical"
-        description="Looking for professional house rewiring in Essex? Our NICEIC approved electricians offer full and partial home rewires with minimal disruption. Free quotes available."
+        title="House Rewire Essex | Full & Partial Rewiring | Parker"
+        description="NICEIC approved house rewiring in Essex, full or partial, with minimal disruption and full certification. Free, no-obligation quotes."
         keywords="house rewire essex, full rewire essex, partial rewire essex, rewiring cost essex, electrician essex"
         canonical="/house-rewire-essex"
         structuredData={structuredData}
@@ -174,6 +166,8 @@ const HouseRewireEssexPage: React.FC = () => {
                   </div>
                 </div>
               </div>
+
+              <ServiceAreaLinks service="house rewiring" />
 
               {/* CTA */}
               <div className="bg-brand-deep text-white p-8 rounded-2xl text-center shadow-lg">
