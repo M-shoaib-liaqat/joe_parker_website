@@ -58,10 +58,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       <p>${sanitized(message).replace(/\n/g, '<br>')}</p>
     `;
 
-    // NOTE: this was previously hardcoded to the agency's personal Gmail address
-    // instead of the business's own inbox — every quote request submitted through
-    // this endpoint was going to the wrong person. Fixed to send to the business.
-    const businessRecipient = 'pesolutions.ltd@hotmail.com';
+    // Quote requests go to the agency inbox (the original, working setup), which
+    // forwards them to the business. Sender stays the business address, as before.
+    const businessRecipient = 'shoaibliaqat318@gmail.com';
 
     // Email to business
     const businessEmail = new brevo.SendSmtpEmail();
@@ -112,7 +111,10 @@ If this is an emergency, please call us directly on +447737447302.`;
 
     return res.status(200).json({ success: true, message: 'Message sent successfully' });
   } catch (err) {
-    console.error('Contact API error:', err);
+    // Brevo's SDK puts the API's JSON error body on err.response.body — log it so the
+    // real cause (unverified sender, bad key, blocked recipient...) shows in Vercel logs.
+    const detail = (err as any)?.response?.body ?? (err as any)?.body;
+    console.error('Contact API error:', err, detail ? JSON.stringify(detail) : '');
     const msg = err instanceof Error ? err.message : String(err);
     return res.status(500).json({
       success: false,
