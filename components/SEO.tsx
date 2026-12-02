@@ -1,9 +1,6 @@
 import React from 'react';
-// Namespace import: a plain named import can throw a hard SyntaxError under some
-// Node ESM/CJS interop setups ("does not provide an export named 'Helmet'")
-// depending on which build of the package gets resolved. This form never fails to link.
-import * as HelmetAsync from 'react-helmet-async';
-const { Helmet } = HelmetAsync;
+// Imported via lib/helmet (resolves the package across Node ESM/CJS interop differences).
+import { Helmet } from '../lib/helmet';
 
 interface SEOProps {
   title?: string;

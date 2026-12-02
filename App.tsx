@@ -1,11 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter, Routes, Route, Link, useLocation } from 'react-router-dom';
-// Namespace import: a plain named import can throw a hard SyntaxError under some
-// Node ESM/CJS interop setups ("does not provide an export named 'HelmetProvider'")
-// depending on which build of the package gets resolved. This form never fails to link.
-import * as HelmetAsync from 'react-helmet-async';
-const { HelmetProvider } = HelmetAsync;
+import { HelmetProvider } from './lib/helmet';
 import { Menu, X, Phone, Mail, Clock, ShieldCheck, Star, ChevronRight, MessageCircle, Image as ImageIcon } from 'lucide-react';
 import StickyCallBar from './components/StickyCallBar';
 import WhatsAppWidget from './components/WhatsAppWidget';
